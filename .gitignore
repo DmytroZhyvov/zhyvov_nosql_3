@@ -1,0 +1,5 @@
+.venv/
+import/*.dat
+import/*.csv
+.DS_Store
+.idea/
